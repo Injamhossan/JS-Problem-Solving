@@ -5,4 +5,4 @@ function reverseString(str) {
     }
     return reversed;
 }
-console.log("1. Reverse String:", reverseString("hello"));
+console.log(reverseString("hello"));
